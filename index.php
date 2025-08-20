@@ -13,6 +13,7 @@ session_start();
 <body>
 <header>
     <h1>CRIMINAL RECORD MANAGEMENT</h1>
+    <p>Secure, centralized records for Police, CBI, and Jail Authorities.</p>
 </header>
 
 <!-- Centered menu in a rectangular cubic box -->
@@ -32,6 +33,21 @@ session_start();
         ensuring efficient law enforcement and justice processes.
     </p>
 </div>
+
+<div class="grid" style="margin-top:18px">
+    <div class="container">
+      <h3>Police Module</h3>
+      <p>Register criminals, manage cases, upload FIRs, and monitor case statuses.</p>
+    </div>
+    <div class="container">
+      <h3>CBI Module</h3>
+      <p>Access national records, analyze patterns, monitor cases, and generate reports.</p>
+    </div>
+    <div class="container">
+      <h3>Jailer Module</h3>
+      <p>Manage convict records, sentence updates, behavior reports, and releases.</p>
+    </div>
+  </div>
 
 <footer>
     &copy; <?php echo date("Y"); ?> Criminal Record Management System
