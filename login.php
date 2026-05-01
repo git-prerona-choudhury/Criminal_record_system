@@ -77,6 +77,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST" && isset($_POST['role'])) {
                 <button type="submit">Jailer</button>
             </form>
         </div>
+        <p class="note">Demo users: username police1/cbi1/jailer1 with password 1234</p>
     <?php else : ?>
         <form method="post">
             <input type="hidden" name="login_role" value="<?php echo htmlspecialchars($role); ?>">
